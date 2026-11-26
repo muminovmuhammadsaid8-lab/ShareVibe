@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: vibeshare
+    runtime: static
+    buildCommand: "echo Ready"
+    staticPublishPath: .
